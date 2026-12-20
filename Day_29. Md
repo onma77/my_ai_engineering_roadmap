@@ -1,0 +1,58 @@
+
+
+Topic: Solving Linear Systems
+
+1. What I Learned
+
+A linear system is represented as:
+
+Ax=b
+
+Where A is the coefficient matrix, x represents unknown values, and b is the output vector.
+
+I learned that linear systems are important in machine learning, especially linear regression, neural networks and optimization.
+
+2. Key Concepts
+
+* Gaussian Elimination: Solves equations by reducing matrices into upper triangular form, followed by back substitution.
+* Partial Pivoting: Swaps rows to avoid dividing by very small numbers and reduce numerical errors.
+* LU Decomposition: Splits a matrix into lower and upper triangular matrices.
+* QR Decomposition: Uses orthogonal matrices to solve systems more stably.
+* Cholesky Decomposition: Factors symmetric positive definite matrices into .
+* Least Squares: Finds the best approximate solution when an exact solution does not exist.
+* Pseudoinverse: Helps solve rectangular or singular systems.
+* Condition Number: Measures how sensitive a solution is to small input changes.
+* Conjugate Gradient: Iteratively solves large sparse linear systems.
+
+3. Important Formulas
+
+Concept	Formula
+Linear system	
+LU	
+QR	
+Cholesky	
+Normal equations	
+Ridge regression	
+Condition number	
+
+4. Practical Work
+
+I studied how to implement the following in Python using NumPy:
+
+* Gaussian elimination with partial pivoting.
+* LU decomposition.
+* Cholesky decomposition.
+* Least squares and ridge regression.
+* Condition number calculation.
+
+I also learned to compare my implementations with NumPy and Scikit-learn results.
+
+5. Key Takeaways
+
+* Linear systems form an important foundation of machine learning.
+* Different matrix structures require different solving methods.
+* Regularization improves stability and helps prevent overfitting.
+* Condition numbers help identify unreliable solutions.
+* Numerical accuracy is important when solving large systems.
+
+Conclusion: I understood how matrix-solving techniques connect to machine learning, particularly regression and optimization. I still need more practical exercises to strengthen my understanding of the implementations.
